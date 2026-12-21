@@ -35,13 +35,6 @@ A web application for managing PG rent records, built with Python, Flask, and SQ
 - **GitHub repository:** https://github.com/kbn-naveen-kumar/pg-rent-manager
 - **Tech stack:** Python, Flask, SQLite
 
-### 💼 JobDost Tracker
-
-A Python and Flask application for Naukri job tracking.
-
-- **Live website:** https://jobdostnaveen.pythonanywhere.com
-- **Tech stack:** Python, Flask
-
 ### 📊 E-Commerce Sales & Customer Insights Dashboard
 
 Analysed e-commerce sales and customer data using Python and SQL to identify revenue trends, top-performing products, customer segments, and business insights. Built an interactive Power BI dashboard for data-driven decision-making.
