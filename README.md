@@ -10,6 +10,7 @@ I'm an ML Data Associate at Amazon with 1.5 years of experience, based in Bengal
 - ☁️ Exploring AWS, Generative AI, and Machine Learning
 - 🌐 Building web applications with Python and Flask
 - 📍 Based in Bengaluru | Immediate joiner
+- **Portfolio:**  https://tinyurl.com/naveen-kumar-portfolio
 
 ---
 
@@ -54,5 +55,5 @@ Analysed e-commerce sales and customer data using Python and SQL to identify rev
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/kbn-naveen-kumar
-- 🌐 Portfolio: https://kbn-naveen-kumar.github.io/KBN-Naveen-Kumar/
+-  **Portfolio:**  https://tinyurl.com/naveen-kumar-portfolio
 - 📧 Email: kbnnaveenkumar@gmail.com
